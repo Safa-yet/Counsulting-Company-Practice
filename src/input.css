@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* google font import */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+@theme {
+  --color-primary: #1a384c;
+  --color-secondary: #ff4a17;
+  --color-bg:#14212b;
+  --container-lg: 70rem;
+  --font-google: "Poppins", sans-serif;
+  --font-google2: "Playfair Display", serif;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* small text */
+
+.textSm {
+  @apply font-bold;
+}
+
+/* primary Btn */
+.primaryBtn {
+  @apply py-3
+     px-5 text-white   rounded  font-semibold font-google2
+       cursor-pointer bg-secondary/95 hover:bg-secondary hover:text-black transition-all duration-300;
+}
+.navLink {
+  @apply hover:border-t-3
+    py-8 px-4 hover:text-secondary
+    transition-all duration-300 text-white;
+}
+
+.searchBox {
+  display: none;
+}
+.searchBox.show-menu {
+  display: block;
+}
+
+.navLinkside {
+  @apply w-full px-4 py-2.5 hover:bg-blue-950 hover:text-white  transition-all 
+     duration-300;
+}
+#toggleNavbar {
+  display: none;
+}
+#toggleNavbar.active {
+  display: block;
+}
+
+.hero__line1 {
+  @apply px-2 py-1;
+}
+
+/*About sec */
+.abbg {
+  background: url(../img/text-bg.png) center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.abAnim {
+  animation: anim 3s linear infinite;
+}
+@keyframes anim {
+  0% {
+    transform: translatey(-10px);
+  }
+  20% {
+    transform: translatey(10px);
+  }
+  40% {
+    transform: translatey(15px);
+  }
+  60% {
+    transform: translatey(10px);
+  }
+  80% {
+    transform: translatey(0px);
+  }
+  100% {
+    transform: translatey(-10px);
+  }
+}
+
+/* .swiper {
+      width: 100%;
+      height: 100%;
+    } */
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+   */
+
+.service__sec {
+  background: var(--color-bg);
+  /* z-index: -1; */
+  position: relative;
+}
+
+.service__body::before{
+    content: "";
+    background-image: url(../img/shape-1.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:absolute;
+    top: 0;
+}
+
+.item{
+  background: url(../img/img-1.png);
+  width:300px;
+}
